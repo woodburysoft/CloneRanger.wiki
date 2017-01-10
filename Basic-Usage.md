@@ -2,7 +2,7 @@ Add a using reference.
 
     using CloneRanger;
 
-## Option 1 - Standard method ##
+## Option 1 - Classic method ##
 
 Create an instance of the Cloner class.
 
