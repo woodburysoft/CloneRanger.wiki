@@ -1,4 +1,4 @@
-Add the following using reference.
+Add a using reference.
 
     using CloneRanger;
 
