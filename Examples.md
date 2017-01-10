@@ -1,1 +1,2 @@
 - [Basic usage](https://github.com/woodburysoft/CloneRanger/wiki/Basic-Usage)
+- [Extension method](https://github.com/woodburysoft/CloneRanger/wiki/Extension-Method)
