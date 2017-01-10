@@ -2,7 +2,7 @@ Add a using reference.
 
     using CloneRanger;
 
-## Option 1 - Standard method ##
+## Path 1 - Standard method ##
 
 Create an instance of the Cloner class.
 
@@ -12,7 +12,7 @@ Clone your object.
         
     MyObject myObjectClone = cloner.Clone(myObject);
 
-## Option 2 - Extension method ##
+## Path 2 - Extension method ##
 
 Clone your object.
         
