@@ -1,0 +1,1 @@
+- [Basic usage](https://github.com/woodburysoft/CloneRanger/wiki/Basic-Usage)
